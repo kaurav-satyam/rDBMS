@@ -1,0 +1,66 @@
+filters:
+  and:
+    - file.hasProperty("status")
+    - '!file.inFolder("Templates")'
+properties:
+  note.book:
+    displayName: Book §
+  note.chapter:
+    displayName: Ch
+  note.status:
+    displayName: Status
+  note.last_revised:
+    displayName: Last revised
+views:
+  - type: table
+    name: All notes by chapter
+    groupBy:
+      property: chapter
+      direction: ASC
+    order:
+      - file.name
+      - book
+      - status
+      - last_revised
+  - type: table
+    name: Not yet solid
+    filters:
+      and:
+        - note.status != "solid"
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - book
+      - last_revised
+  - type: table
+    name: Revised longest ago
+    order:
+      - file.name
+      - last_revised
+      - status
+      - book
+    sort:
+      - property: last_revised
+        direction: ASC
+  - type: table
+    name: Rules & Gotchas
+    filters:
+      and:
+        - file.inFolder("Rules & Gotchas")
+    order:
+      - file.name
+      - status
+      - last_revised
+  - type: table
+    name: Book vs PostgreSQL differences
+    filters:
+      and:
+        - file.hasTag("pg-differs")
+    groupBy:
+      property: chapter
+      direction: ASC
+    order:
+      - file.name
+      - book

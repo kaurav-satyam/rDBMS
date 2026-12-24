@@ -1,0 +1,21 @@
+# PostgreSQL lab for Database System Concepts (6e)
+# On the FIRST start (empty volume) PostgreSQL runs every file in ./sql in name order:
+#   01_schema.sql -> 02_seed_small.sql -> 03_verify.sql
+# Later starts reuse the volume and do NOT re-run them (see Setup.md to reset).
+services:
+  postgres:
+    image: postgres:18
+    container_name: rdbms-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: developer
+      POSTGRES_PASSWORD: local_dev_password
+      POSTGRES_DB: rdbms_lab
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - ./sql:/docker-entrypoint-initdb.d:ro
+
+volumes:
+  postgres_data:

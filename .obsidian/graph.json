@@ -1,0 +1,79 @@
+{
+  "collapse-filter": true,
+  "search": "-path:Templates",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Maps OR file:\"00 Home\"",
+      "color": {
+        "a": 1,
+        "rgb": 14922561
+      }
+    },
+    {
+      "query": "path:\"Concepts/Introduction\"",
+      "color": {
+        "a": 1,
+        "rgb": 8037111
+      }
+    },
+    {
+      "query": "path:\"Concepts/Relational Model\"",
+      "color": {
+        "a": 1,
+        "rgb": 4026336
+      }
+    },
+    {
+      "query": "path:SQL",
+      "color": {
+        "a": 1,
+        "rgb": 4174463
+      }
+    },
+    {
+      "query": "path:\"Rules & Gotchas\"",
+      "color": {
+        "a": 1,
+        "rgb": 15029067
+      }
+    },
+    {
+      "query": "path:Cheatsheets",
+      "color": {
+        "a": 1,
+        "rgb": 15763518
+      }
+    },
+    {
+      "query": "path:Practice",
+      "color": {
+        "a": 1,
+        "rgb": 10711543
+      }
+    },
+    {
+      "query": "path:Lab",
+      "color": {
+        "a": 1,
+        "rgb": 9147550
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": true
+}

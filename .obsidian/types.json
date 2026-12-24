@@ -1,0 +1,10 @@
+{
+  "types": {
+    "book": "text",
+    "chapter": "number",
+    "status": "text",
+    "last_revised": "date",
+    "aliases": "aliases",
+    "tags": "tags"
+  }
+}
